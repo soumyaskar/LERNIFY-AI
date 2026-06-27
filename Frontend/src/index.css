@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@keyframes float1 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes float2 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes float3 {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+.float-1 { animation: float1 4s ease-in-out infinite; }
+.float-2 { animation: float2 5s ease-in-out infinite; }
+.float-3 { animation: float3 3.5s ease-in-out infinite; }
+
+.scrollbar-hide {
+  -ms-overflow-style:none;
+  scrollbar-width:none;
+
+}
+.scrollbar-hide:webkit-scrolbar{
+  display:none;
+}
